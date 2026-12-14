@@ -155,9 +155,27 @@
     <ClInclude Include="PersonnelDatabase.h" />
     <ClInclude Include="Position.h" />
     <ClInclude Include="ReportGenerator.h" />
+    <ClInclude Include="Stack.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Class_Diagram.cd" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Command.cpp" />
+    <ClCompile Include="CommandManager.cpp" />
+    <ClCompile Include="ConsoleUI.cpp" />
+    <ClCompile Include="Date.cpp" />
+    <ClCompile Include="Department.cpp" />
+    <ClCompile Include="Employee.cpp" />
+    <ClCompile Include="FileStorage.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Manager.cpp" />
+    <ClCompile Include="Order.cpp" />
+    <ClCompile Include="Orders.cpp" />
+    <ClCompile Include="Person.cpp" />
+    <ClCompile Include="PersonnelDatabase.cpp" />
+    <ClCompile Include="Position.cpp" />
+    <ClCompile Include="ReportGenerator.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

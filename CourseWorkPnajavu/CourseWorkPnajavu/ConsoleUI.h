@@ -1,4 +1,5 @@
 #pragma once
+#include <memory>
 #include <string>
 #include "CommandManager.h"
 #include "Date.h"
@@ -23,6 +24,9 @@ private:
     void dismissEmployee();     // оформление приказа об увольнении
     void editEmployee();        // редактирование сотрудника (EditEmployeeCommand)
     void deleteEmployee();      // удаление сотрудника (DeleteEmployeeCommand)
+    // Выполняет команду через CommandManager и записывает её в journal.log.
+    void runCommand(std::unique_ptr<Command> command);
+
     void undoLastAction();      // отмена последнего действия (commands_.undo())
 
     // Ввод с проверкой: повторяет запрос, пока пользователь не введёт корректное значение.

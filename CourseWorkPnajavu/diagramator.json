@@ -1,0 +1,329 @@
+{
+  "version": 2,
+  "output": "C:\\Users\\egorz\\OneDrive\\Desktop\\курсач_пнаяву\\classdiagram.typ",
+  "autoExport": true,
+  "style": {
+    "styleVersion": 2,
+    "name": "GOST",
+    "font": [
+      "Times New Roman",
+      "Liberation Serif",
+      "serif"
+    ],
+    "fontSize": 13.0,
+    "nameFontSize": 14.0,
+    "stereotypeFontSize": 11.0,
+    "lineHeight": 18.0,
+    "paddingX": 8.0,
+    "paddingY": 4.0,
+    "borderWidth": 1.0,
+    "cornerRadius": 0.0,
+    "nameBold": true,
+    "kindBadge": false,
+    "colors": {
+      "text": "#000000",
+      "border": "#000000",
+      "fill": "#ffffff",
+      "headerFill": "#ffffff",
+      "edge": "#000000",
+      "badge": "#add1b2"
+    },
+    "orthogonalEdges": false,
+    "edgeMergeTargets": true,
+    "edgeEditable": false,
+    "edgeClearance": 12.0,
+    "edgePortSpacing": 20.0,
+    "edgeBendPenalty": 24.0,
+    "edgeSourceSide": "top",
+    "edgeTargetSide": "bottom",
+    "edgeWidth": 1.0,
+    "arrowSize": 12.0,
+    "edgeDashLength": 6.0,
+    "edgeDashGap": 4.0,
+    "interfaceHidesAttributes": true,
+    "showStereotype": true,
+    "templateNotation": "corner",
+    "memberIconStyle": "text",
+    "showMethodParams": true,
+    "showMethodReturnType": true
+  },
+  "positions": {
+    "class_apply_order_command": {
+      "x": 0.0,
+      "y": 1692.0
+    },
+    "class_command": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "class_command_manager": {
+      "x": 364.8,
+      "y": 0.0
+    },
+    "class_console_u_i": {
+      "x": 808.8,
+      "y": 0.0
+    },
+    "class_date": {
+      "x": 1288.8,
+      "y": 0.0
+    },
+    "class_delete_employee_command": {
+      "x": 480.0,
+      "y": 1692.0
+    },
+    "class_department": {
+      "x": 1768.8,
+      "y": 0.0
+    },
+    "class_dismissal_order": {
+      "x": 960.0,
+      "y": 1692.0
+    },
+    "class_edit_employee_command": {
+      "x": 1440.0,
+      "y": 1692.0
+    },
+    "class_employee": {
+      "x": 1920.0,
+      "y": 1692.0
+    },
+    "class_file_exception": {
+      "x": 2400.0,
+      "y": 1692.0
+    },
+    "class_file_storage": {
+      "x": 2448.8,
+      "y": 0.0
+    },
+    "class_hire_order": {
+      "x": 2800.8,
+      "y": 1692.0
+    },
+    "class_hr_exception": {
+      "x": 2928.8,
+      "y": 0.0
+    },
+    "class_integrity_exception": {
+      "x": 3280.8,
+      "y": 1692.0
+    },
+    "class_list": {
+      "x": 0.0,
+      "y": 516.0
+    },
+    "class_list_1_1_iterator": {
+      "x": 357.6,
+      "y": 516.0
+    },
+    "class_manager": {
+      "x": 0.0,
+      "y": 2598.0
+    },
+    "class_not_found_exception": {
+      "x": 0.0,
+      "y": 2244.0
+    },
+    "class_order": {
+      "x": 944.0,
+      "y": 516.0
+    },
+    "class_person": {
+      "x": 1424.0,
+      "y": 516.0
+    },
+    "class_personnel_database": {
+      "x": 1904.0,
+      "y": 516.0
+    },
+    "class_position": {
+      "x": 2384.0,
+      "y": 516.0
+    },
+    "class_report_generator": {
+      "x": 2856.8,
+      "y": 516.0
+    },
+    "class_stack": {
+      "x": 0.0,
+      "y": 1212.0
+    },
+    "class_transfer_order": {
+      "x": 429.6,
+      "y": 2244.0
+    },
+    "class_validation_exception": {
+      "x": 909.6,
+      "y": 2244.0
+    },
+    "struct_experience": {
+      "x": 2248.8,
+      "y": 0.0
+    },
+    "struct_list_1_1_node": {
+      "x": 744.0,
+      "y": 516.0
+    },
+    "struct_stack_1_1_node": {
+      "x": 400.8,
+      "y": 1212.0
+    }
+  },
+  "collapsed": {
+    "class_apply_order_command": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_command": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_command_manager": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_console_u_i": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_date": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_delete_employee_command": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_department": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_dismissal_order": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_edit_employee_command": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_employee": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_file_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_file_storage": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_hire_order": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_hr_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_integrity_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_list": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_list_1_1_iterator": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_manager": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_not_found_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_order": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_person": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_personnel_database": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_position": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_report_generator": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_stack": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_transfer_order": {
+      "attributes": false,
+      "methods": false
+    },
+    "class_validation_exception": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_experience": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_list_1_1_node": {
+      "attributes": false,
+      "methods": false
+    },
+    "struct_stack_1_1_node": {
+      "attributes": false,
+      "methods": false
+    }
+  },
+  "hidden": {
+    "class_apply_order_command": false,
+    "class_command": false,
+    "class_command_manager": false,
+    "class_console_u_i": false,
+    "class_date": false,
+    "class_delete_employee_command": false,
+    "class_department": false,
+    "class_dismissal_order": false,
+    "class_edit_employee_command": false,
+    "class_employee": false,
+    "class_file_exception": false,
+    "class_file_storage": false,
+    "class_hire_order": false,
+    "class_hr_exception": false,
+    "class_integrity_exception": false,
+    "class_list": false,
+    "class_list_1_1_iterator": false,
+    "class_manager": false,
+    "class_not_found_exception": false,
+    "class_order": false,
+    "class_person": false,
+    "class_personnel_database": false,
+    "class_position": false,
+    "class_report_generator": false,
+    "class_stack": false,
+    "class_transfer_order": false,
+    "class_validation_exception": false,
+    "struct_experience": false,
+    "struct_list_1_1_node": false,
+    "struct_stack_1_1_node": false
+  },
+  "hiddenRelationTypes": [],
+  "connections": [],
+  "notes": []
+}

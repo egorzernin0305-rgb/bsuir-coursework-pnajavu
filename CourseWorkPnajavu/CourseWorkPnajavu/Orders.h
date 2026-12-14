@@ -11,6 +11,7 @@ private:
 
 public:
     HireOrder(int number, const Date& date, std::shared_ptr<Employee> employee);
+    std::shared_ptr<Employee> getEmployee() const;  // принимаемый сотрудник (нужен для записи в файл)
 
     std::string getType() const override;         // "Прием"
     void apply(PersonnelDatabase& db) override;   // проверяет должность/подразделение и добавляет сотрудника
@@ -29,6 +30,8 @@ private:
 public:
     TransferOrder(int number, const Date& date, int tabNumber,
                   int newPositionId, int newDepartmentId);
+    int getNewPositionId() const;     // новая должность (для записи в файл)
+    int getNewDepartmentId() const;   // новое подразделение (для записи в файл)
 
     std::string getType() const override;         // "Перевод"
     void apply(PersonnelDatabase& db) override;   // запоминает старые значения, ставит новые
